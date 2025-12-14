@@ -1,0 +1,58 @@
+# -------------------------
+# Core / utilities
+# -------------------------
+numpy>=1.24
+pandas>=2.0
+tqdm>=4.66
+rich>=13.7
+python-dotenv>=1.0
+pyyaml>=6.0
+jsonlines>=4.0
+tenacity>=8.2
+requests>=2.31
+
+# -------------------------
+# Notebooks (optional but common)
+# -------------------------
+jupyter>=1.0
+ipykernel>=6.29
+
+# -------------------------
+# Data / NLP
+# -------------------------
+datasets>=2.20
+tokenizers>=0.19
+
+# -------------------------
+# LLM training stack
+# -------------------------
+transformers>=4.41
+accelerate>=0.33
+peft>=0.11
+trl>=0.12
+
+# PyTorch (install separately for CUDA/MPS wheels if needed)
+torch>=2.1
+
+# -------------------------
+# Unsloth (fast finetuning / GRPO workflows)
+# -------------------------
+unsloth>=2024.9
+
+# -------------------------
+# Experiment tracking (optional)
+# -------------------------
+wandb>=0.17
+
+# -------------------------
+# LLM-as-a-Judge / API clients (optional)
+# -------------------------
+openai>=1.30
+groq>=0.9
+
+# -------------------------
+# Eval / analysis (optional)
+# -------------------------
+scikit-learn>=1.4
+matplotlib>=3.8
+
